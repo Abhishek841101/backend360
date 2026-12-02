@@ -1,3 +1,4 @@
+
 const mongoose = require("mongoose");
 
 const leadSchema = new mongoose.Schema(
@@ -22,10 +23,18 @@ const leadSchema = new mongoose.Schema(
       default: 0,
     },
 
+    // Assigned Employee
     assignedTo: {
       type: mongoose.Schema.Types.ObjectId,
       ref: "User",
       required: true,
+    },
+
+    // Employee ka Owner
+    assignedOwner: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "User",
+      default: null,
     },
 
     status: {
@@ -40,6 +49,17 @@ const leadSchema = new mongoose.Schema(
         "Payment Done",
       ],
       default: "New",
+    },
+
+    followUpDate: {
+      type: Date,
+      default: null,
+    },
+
+    lastUpdatedBy: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "User",
+      default: null,
     },
 
     remarks: [

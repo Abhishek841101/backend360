@@ -24,7 +24,7 @@ const propertySchema = new mongoose.Schema(
         "Plot",
         "Land",
         "RowHouse",
-        "Bunglow",
+        "BunCOZ`E",
       ],
       required: true,
       index: true,

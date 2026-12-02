@@ -90,7 +90,7 @@ const solarRoutes = require("./routes/solarRoutes");
 const businessRoutes = require("./routes/businessRoutes"); // ADD THIS
 const carWashingRoutes = require("./routes/carWashingRoutes");
 const popularProductRoutes = require("./routes/popularProductRoutes");
-
+const ownerRoutes = require("./routes/ownerRoutes");
 
 /* ======================
    ROUTES
@@ -102,7 +102,7 @@ app.use("/api/business", businessRoutes); // ADD THIS
 app.use("/api/carwashing", carWashingRoutes);  
 app.use("/api/popularproduct", popularProductRoutes);
 
-
+app.use("/api/owner", ownerRoutes);
 /* ======================
    HEALTH CHECK
 ====================== */
